@@ -53,9 +53,9 @@ export const TestClassInstance = new TestClass();
 ```typescript
 class TestClass implements TestInterface {
     function doSomething(variable: VarType) {
-if (variable) {
+        if (variable) {
             // do something
-}
+        }
     }
 }
 ```
@@ -117,10 +117,10 @@ public doSomething(
 ```react
 return (
     <Component
-propA={valueA}
-propB={valueB}
-children={(props) => (
-<Subcomponent {...props}/>
+        propA={valueA}
+        propB={valueB}
+        children={(props) => (
+        <Subcomponent {...props}/>
     )}/>
 );
 ```
@@ -130,11 +130,10 @@ children={(props) => (
 ```react
 return (
     <Component withLabel={false}>
-<Subcomponent
-   boolValue
-   propA={valueA}
-   propB={valueB}/>
-
+        <Subcomponent
+           boolValue
+           propA={valueA}
+           propB={valueB}/>
     <Component/>
 );
 ```
